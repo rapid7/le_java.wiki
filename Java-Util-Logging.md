@@ -1,5 +1,4 @@
 [![Build Status](https://travis-ci.org/logentries/le_java.png?branch=master)](https://travis-ci.org/logentries/le_java)
-
 Java Util Logging
 =================
 
