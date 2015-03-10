@@ -2,10 +2,18 @@
 Java Util Logging
 =================
 
+First add a dependency on the le_java library, maven users copy the following into your pom.xml.
+
+    <dependency>
+        <groupId>com.logentries</groupId>
+        <artifactId>logentries-appender</artifactId>
+        <version>1.1.29</version>
+    </dependency>
+
 You will need to include your logging token, port, endpoint and formatter in a properties file,
 a sample is included in this repository [here](https://raw.githubusercontent.com/logentries/le_java/master/configFiles/logging.properties.example).
 
-	handlers = com.logentries.jul.LogentriesHandler
+    handlers = com.logentries.jul.LogentriesHandler
     .handlers = com.logentries.jul.LogentriesHandler
     
     com.logentries.jul.LogentriesHandler.token = aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee
