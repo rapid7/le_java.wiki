@@ -8,9 +8,9 @@ Logging To Logentries from Java
 Logentries currently supports logging from Java using the following logging libraries:
 
 * [Log4J](https://github.com/logentries/le_java/wiki/Log4j)
-* [Log4J2](https://github.com/logentries//wiki/Log4j2)
-* [Logback](https://github.com/logentries//wiki/Logback)
-* [Java Util Logging](https://github.com/logentries//wiki/Java-Util-Logging)
+* [Log4J2](https://github.com/logentries/wiki/Log4j2)
+* [Logback](https://github.com/logentries/wiki/Logback)
+* [Java Util Logging](https://github.com/logentries/wiki/Java-Util-Logging)
 
 -------
 
