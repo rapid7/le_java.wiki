@@ -1,8 +1,5 @@
 [![Build Status](https://travis-ci.org/logentries/le_java.png?branch=master)](https://travis-ci.org/logentries/le_java)
 
-[Please see our wiki for full documentation and installation](https://github.com/logentries/le_java/wiki)
-=======
-
 -------
 
 Logging To Logentries from Java
