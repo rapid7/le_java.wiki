@@ -29,6 +29,14 @@ Place this in your pom.xml
         <artifactId>logentries-appender</artifactId>
         <version>RELEASE</version>
     </dependency>
+    <!-- if AsyncLogger is used, uncomment this dependency.
+         AsyncLogger uses disruptor in its backend.
+    <dependency>
+            <groupId>com.lmax</groupId>
+            <artifactId>disruptor</artifactId>
+            <version>RELEASE</version>
+     </dependency>
+     -->
 
 Note: logentries-appender>=1.1.36 is compatible with log4j2>=2.7. To use logentries-appender with log4j2<2.7, logentries-appender version must be lower than 1.1.36. 
 
