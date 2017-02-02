@@ -8,6 +8,7 @@ To configure log4j2, you will need to perform the following:
     * (2) Install the Logentries appender.
     * (3) Configure the Logentries appender.
 
+
 Maven Users
 -----------
 
@@ -16,18 +17,20 @@ Place this in your pom.xml
     <dependency>
         <groupId>org.apache.logging.log4j</groupId>
         <artifactId>log4j-api</artifactId>
-        <version>2.1</version>
+        <version>2.7</version>
     </dependency>
     <dependency>
         <groupId>org.apache.logging.log4j</groupId>
         <artifactId>log4j-core</artifactId>
-        <version>2.1</version>
+        <version>2.7</version>
     </dependency>
     <dependency>
         <groupId>com.logentries</groupId>
         <artifactId>logentries-appender</artifactId>
         <version>RELEASE</version>
     </dependency>
+
+Note: logentries-appender>=1.1.36 is compatible with log4j2>=2.7. To use logentries-appender with log4j2<2.7, logentries-appender version must be lower than 1.1.36. 
 
 Manual Install
 --------------
@@ -40,7 +43,7 @@ Retrieve log4j2 jar file and place it the `WEB-INF/lib` folder of your project.
 
 Then add it to the build path from within your project.
 
-The next file you need is logentriesappender-{VERSION}.jar which is the appender for log4j2. You can get it <a href="http://search.maven.org/remotecontent?filepath=com/logentries/logentries-appender/1.1.29/logentries-appender-1.1.29.jar">here.</a>
+The next file you need is logentries-appender-{VERSION}.jar which is the appender for log4j2. You can get it <a href="http://search.maven.org/remotecontent?filepath=com/logentries/logentries-appender/1.1.29/logentries-appender-1.1.29.jar">here.</a>
 
 Place this in the `WEB-INF/lib` folder of your project and add it to the buildpath as done above with log4j2 jar.
 
