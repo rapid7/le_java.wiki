@@ -1,25 +1,25 @@
-[![Build Status](https://travis-ci.org/rapid7/r7insight_java.png?branch=master)](https://travis-ci.org/rapid7/r7insight_java)
+[![Build Status](https://travis-ci.org/logentries/le_java.png?branch=master)](https://travis-ci.org/logentries/le_java)
 Java Util Logging
 =================
 
-First add a dependency on the r7insight_java library, maven users copy the following into your pom.xml.
+First add a dependency on the le_java library, maven users copy the following into your pom.xml.
 
     <dependency>
-        <groupId>com.rapid7</groupId>
-        <artifactId>r7insight_java</artifactId>
-        <version>RELEASE</version>
+        <groupId>com.logentries</groupId>
+        <artifactId>logentries-appender</artifactId>
+        <version>1.1.29</version>
     </dependency>
 
 You will need to include your logging token, port, endpoint and formatter in a properties file,
-a sample is included in this repository [here](https://raw.githubusercontent.com/rapid7/r7insight_java/master/configFiles/logging.properties.example).
+a sample is included in this repository [here](https://raw.githubusercontent.com/logentries/le_java/master/configFiles/logging.properties.example).
 
-    handlers = com.rapid7.jul.LogentriesHandler
-    .handlers = com.rapid7.jul.LogentriesHandler
+    handlers = com.logentries.jul.LogentriesHandler
+    .handlers = com.logentries.jul.LogentriesHandler
     
-    com.rapid7.jul.LogentriesHandler.token = aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee
-    com.rapid7.jul.LogentriesHandler.port = 10000
-    com.rapid7.jul.LogentriesHandler.host = data.logentries.com
-    com.rapid7.jul.LogentriesHandler.formatter = java.util.logging.SimpleFormatter
+    com.logentries.jul.LogentriesHandler.token = aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee
+    com.logentries.jul.LogentriesHandler.port = 10000
+    com.logentries.jul.LogentriesHandler.host = data.logentries.com
+    com.logentries.jul.LogentriesHandler.formatter = java.util.logging.SimpleFormatter
 
 You will need these imports.
 	
