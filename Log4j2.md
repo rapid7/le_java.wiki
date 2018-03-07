@@ -61,7 +61,7 @@ Configure the Log4J2 plugin
 Create a log4j2.xml file and include at least the following to log to logentries:
 
     <?xml version="1.0" encoding="UTF-8"?>
-    <Configuration status="WARN">
+    <Configuration status="WARN" packages="com.rapid7.log4j2">
         <Appenders>
             <Logentries ssl="false">
                 <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss ZZZ} %F.%L level:%-5p%m"/>
